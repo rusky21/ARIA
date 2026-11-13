@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-24",
+  "typescript": {
+    "passed": 230,
+    "files": 13,
+    "failed": 0
+  },
+  "core": {
+    "passed": 185,
+    "failed": 0
+  },
+  "mcp": {
+    "passed": 15,
+    "failed": 0
+  },
+  "contracts": "C# discovery fixture accepted by Zod; previous fixtures retained",
+  "builds": {
+    "typecheck": true,
+    "vite": true,
+    "dotnetRelease": true,
+    "dotnetWarnings": 0
+  },
+  "package": {
+    "release": "release/ARIA-Additive-sprint-13",
+    "files": 1173,
+    "bytes": 268506654,
+    "allHashesVerified": true
+  },
+  "smokeOk": true,
+  "packagedSmoke": "sprint-13-packaged-smoke.json",
+  "network": {
+    "loopbackFixturesOnly": true,
+    "lanScanned": false,
+    "physicalIdentityConfirmed": false,
+    "nativePickerRenderedWithSyntheticInventory": true
+  },
+  "hardwareTests": false,
+  "cleanOfflineInstallationTest": false,
+  "newDependencies": false,
+  "catalogSuiteRerun": false,
+  "readiness": {
+    "approximatePercent": 32,
+    "previousApproximatePercent": 31,
+    "range": [
+      25,
+      35
+    ],
+    "formalWeightedRubric": false
+  }
+}

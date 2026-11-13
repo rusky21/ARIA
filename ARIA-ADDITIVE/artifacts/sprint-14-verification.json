@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-24",
+  "typescript": {
+    "passed": 259,
+    "files": 15,
+    "failed": 0
+  },
+  "core": {
+    "passed": 205,
+    "failed": 0
+  },
+  "mcp": {
+    "passed": 15,
+    "failed": 0
+  },
+  "contracts": "C# mDNS fixtures accepted by strict Zod; prior fixtures retained",
+  "builds": {
+    "typecheck": true,
+    "vite": true,
+    "dotnetRelease": true,
+    "dotnetWarnings": 0
+  },
+  "package": {
+    "release": "release/ARIA-Additive-sprint-14",
+    "files": 1173,
+    "bytes": 268662105,
+    "allHashesVerified": true
+  },
+  "packagedSmoke": "sprint-14-packaged-smoke.json",
+  "smokeOk": true,
+  "network": {
+    "loopbackFixturesOnly": true,
+    "lanScanned": false,
+    "realMulticastInteroperabilityQualified": false,
+    "physicalIdentityConfirmed": false
+  },
+  "gcodeBytes": 2629690,
+  "gcodeSha256": "19aec42354d539cee4f8ad06cf6513b526a7a1be00012393043c8aaff7ca52e4",
+  "newDependencies": false,
+  "catalogSuiteRerun": false,
+  "securityAuditRerun": false,
+  "cleanOfflineInstallationTest": false,
+  "readiness": {
+    "approximatePercent": 33,
+    "previousApproximatePercent": 32,
+    "range": [
+      25,
+      35
+    ],
+    "formalWeightedRubric": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "checkedAtUtc": "2026-10-22T21:23:22.9954547+00:00",
+  "purpose": "reference-only",
+  "simulated": false,
+  "artifact": {
+    "artifactId": "207bbc12-238b-4b65-828d-45aaad9313de",
+    "modelId": "40b89b35-0e6a-4d6c-8fd0-e95e6ff15200",
+    "runId": "61bd5d12-f1c6-4b99-b24f-1753ee3a59fa",
+    "sha256": "9d55c022d354f0e6d8b46dc0fcfdc4a6b2791b505e735b6bb419e854708d6ae2",
+    "byteLength": 2629690,
+    "slicerVersion": "2.9.6",
+    "profileSha256": "df2702c8561cea10674b9a2894b285212c3202dbc0e22a9db4525a9c0bdc67b3",
+    "modelSha256": "1f51b10e42b397aa96eb77bb3ed5c99a92cc24df7dfd166d24b27b59df746c86",
+    "purpose": "reference-only"
+  },
+  "inspection": {
+    "commandCount": 90519,
+    "motionCount": 89863,
+    "maximumZMm": 30
+  },
+  "elapsedMilliseconds": 3516.0405,
+  "bundleManifestSha256": "cc6c7dbde778c83babe27a261c23b6a0438e84a8473230f5f34299ce10aa92e0",
+  "stagedFilesRemoved": true,
+  "limitations": [
+    "Not approved for physical printing",
+    "Desktop slice_engine still simulated",
+    "No restricted process identity, network denial or hard disk quota",
+    "Limited reference G-code grammar, not firmware certification",
+    "Temporary synthetic STL/profile/G-code are disk-backed; deletion is not secure erase"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "request": {
+    "scopeId": "33333333-3333-4333-8333-333333333333",
+    "targetId": "66666666-6666-4666-8666-000000000001",
+    "expectedGeneration": 1
+  },
+  "before": {
+    "schemaVersion": 2,
+    "targetId": "66666666-6666-4666-8666-000000000001",
+    "generation": 1,
+    "evaluatedAt": "2026-10-22T09:00:00+00:00",
+    "facts": [
+      {
+        "key": "model-key",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "technology",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "firmware-version",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "nozzle-diameter-mm",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "loaded-material-id",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "controller-software-version",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "configured-nozzle-diameter-mm",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "active-extruder",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      }
+    ],
+    "physicalIdentityConfirmed": false,
+    "canStartPrint": false
+  },
+  "updated": {
+    "schemaVersion": 2,
+    "targetId": "66666666-6666-4666-8666-000000000001",
+    "generation": 2,
+    "evaluatedAt": "2026-10-22T09:00:01+00:00",
+    "facts": [
+      {
+        "key": "model-key",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "technology",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "firmware-version",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "nozzle-diameter-mm",
+        "state": "confirmed",
+        "value": {
+          "text": null,
+          "number": 0.6
+        },
+        "evidence": [
+          {
+            "sourceId": "operator-review",
+            "kind": "operator-confirmation",
+            "value": {
+              "text": null,
+              "number": 0.6
+            },
+            "observedAt": "2026-10-22T09:00:00+00:00",
+            "expiresAt": "2026-10-22T09:02:00+00:00",
+            "isCurrent": true
+          }
+        ]
+      },
+      {
+        "key": "loaded-material-id",
+        "state": "confirmed",
+        "value": {
+          "text": "petg",
+          "number": null
+        },
+        "evidence": [
+          {
+            "sourceId": "operator-review",
+            "kind": "operator-confirmation",
+            "value": {
+              "text": "petg",
+              "number": null
+            },
+            "observedAt": "2026-10-22T09:00:00+00:00",
+            "expiresAt": "2026-10-22T09:02:00+00:00",
+            "isCurrent": true
+          }
+        ]
+      },
+      {
+        "key": "controller-software-version",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "configured-nozzle-diameter-mm",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "active-extruder",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      }
+    ],
+    "physicalIdentityConfirmed": false,
+    "canStartPrint": false
+  }
+}

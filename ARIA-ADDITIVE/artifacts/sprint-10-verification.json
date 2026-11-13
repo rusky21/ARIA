@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-24",
+  "sprint": 10,
+  "typescript": {
+    "passed": 168,
+    "files": 9
+  },
+  "core": {
+    "passed": 160,
+    "newDiscovery": 13,
+    "newPlacement": 10
+  },
+  "mcp": {
+    "passed": 15
+  },
+  "failed": 0,
+  "contractProbe": {
+    "existingEvents": 13,
+    "equipment": true,
+    "placement": true
+  },
+  "loopbackHttp": true,
+  "lanScanned": false,
+  "physicalPrinters": false,
+  "newUi": false,
+  "newBridge": false,
+  "newPackagedRelease": false,
+  "newWindowSmoke": false,
+  "lastAcceptedRelease": "sprint-9",
+  "catalogTestsRerun": false,
+  "lastCatalogPassed": 10,
+  "dependencyChanges": false,
+  "productReadinessPercent": null
+}

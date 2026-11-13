@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "acceptedOn": "2026-10-25",
+  "sprint": 17,
+  "archive": "source-sprint-17-checkpoint.zip",
+  "entries": 410,
+  "verifiedEntries": 410,
+  "bytes": 8228307,
+  "sha256": "2e06a87ef16b3829a9354df603686c507e3ed5c501f9e66e3448be8fe1b5fed4",
+  "sourceEntriesAllMatched": true,
+  "dependenciesAndRuntimeIncluded": false,
+  "acceptedPackage": "release/ARIA-Additive-sprint-17",
+  "typescriptChecks": 344,
+  "coreChecks": 267,
+  "mcpChecks": 15,
+  "packagedSmoke": true,
+  "readinessEstimatePercent": 36
+}

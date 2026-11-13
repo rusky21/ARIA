@@ -74,3 +74,8 @@ traffic.db
 **/*.user
 Thumbs.db
 Desktop.ini
+
+# Local agent & outputs
+.agents/
+outputs/
+**/outputs/

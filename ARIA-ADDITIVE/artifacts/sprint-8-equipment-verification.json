@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-24",
+  "sprint": 8,
+  "scope": "equipment-foundation",
+  "readiness": {
+    "productPercent": null,
+    "deltaPercentagePoints": null,
+    "historicalMvpPercent": 55
+  },
+  "catalog": {
+    "mode": "offline-verify",
+    "models": 453,
+    "vendors": 71,
+    "sourceFiles": 73,
+    "catalogSha256": "277fe83d29e53a2855f238e6e834aaa8e1db1ca6f29f33b167d043aeba7d963c",
+    "rawBytes": 1726582,
+    "purpose": "research-metadata-only",
+    "runtimeEnabled": false
+  },
+  "checks": {
+    "typescript": 127,
+    "nativeCore": 123,
+    "nativeMcp": 15,
+    "catalog": 10,
+    "previousUiEventVariants": 13,
+    "equipmentDecisionFixtures": 4,
+    "typescriptStrict": true,
+    "productionUiBuild": true,
+    "dotnetReleaseBuild": true
+  },
+  "boundaries": {
+    "newUiIntegration": false,
+    "realDeviceDiscovery": false,
+    "hardwarePrinting": false,
+    "newPackagedRelease": false,
+    "freshWindowSmoke": false,
+    "lastAcceptedWindowRelease": "sprint-7"
+  },
+  "documents": {
+    "files": 22,
+    "localLinks": 123,
+    "errors": []
+  }
+}

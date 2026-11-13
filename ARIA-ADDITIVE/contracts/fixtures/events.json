@@ -1,0 +1,235 @@
+[
+  {
+    "type": "run.started",
+    "payload": {},
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000001",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 1,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "message.delta",
+    "payload": {
+      "text": "\u0414\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u044F"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000002",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 2,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "tool.started",
+    "payload": {
+      "toolCallId": "33333333-3333-4333-8333-333333333333",
+      "toolName": "analyze_geometry"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000003",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 3,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "tool.progress",
+    "payload": {
+      "toolCallId": "33333333-3333-4333-8333-333333333333",
+      "toolName": "analyze_geometry",
+      "progress": 55,
+      "message": "\u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000004",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 4,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "geometry.analyzed",
+    "payload": {
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "triangleCount": 4,
+      "dimensionsMm": [
+        10,
+        10,
+        10
+      ],
+      "watertight": null,
+      "hasSelfIntersections": null,
+      "warnings": [
+        "\u0415\u0434\u0438\u043D\u0438\u0446\u044B \u043F\u0440\u0438\u043D\u044F\u0442\u044B \u0437\u0430 \u043C\u043C; \u0441\u0430\u043C\u043E\u043F\u0435\u0440\u0435\u0441\u0435\u0447\u0435\u043D\u0438\u044F \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u044B."
+      ],
+      "format": "binary",
+      "units": "assumed-mm",
+      "topology": {
+        "boundaryEdgeCount": 0,
+        "nonManifoldEdgeCount": 0,
+        "inconsistentWindingEdgeCount": 0,
+        "closedEdgeManifold": true
+      }
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000005",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 5,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "profile.resolved",
+    "payload": {
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "profileId": "demo-petg-fdm-01",
+      "profileVersion": "1.0.0",
+      "profileSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "catalogVersion": "1.0.0",
+      "printerId": "demo-fdm-01",
+      "materialId": "demo-petg",
+      "simulated": true,
+      "source": "\u0423\u0447\u0435\u0431\u043D\u044B\u0439 \u043A\u0430\u0442\u0430\u043B\u043E\u0433 ARIA Additive",
+      "unitsConfirmed": true,
+      "buildVolumeMm": [
+        220,
+        220,
+        250
+      ],
+      "layerHeightMm": 0.2,
+      "infillPercent": 30,
+      "nozzleTemperatureC": 240,
+      "bedTemperatureC": 80,
+      "warnings": [
+        "\u0421\u0430\u043C\u043E\u043F\u0435\u0440\u0435\u0441\u0435\u0447\u0435\u043D\u0438\u044F \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u044B; \u0441\u043B\u0430\u0439\u0441\u0438\u043D\u0433 \u0434\u0435\u043C\u043E\u043D\u0441\u0442\u0440\u0430\u0446\u0438\u043E\u043D\u043D\u044B\u0439."
+      ]
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000006",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 6,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "tool.completed",
+    "payload": {
+      "toolCallId": "33333333-3333-4333-8333-333333333333",
+      "toolName": "analyze_geometry",
+      "summary": "\u0413\u043E\u0442\u043E\u0432\u043E"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000007",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 7,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "tool.failed",
+    "payload": {
+      "toolCallId": "33333333-3333-4333-8333-333333333333",
+      "toolName": "slice_engine",
+      "code": "SLICE_TIMEOUT",
+      "message": "\u0422\u0430\u0439\u043C\u0430\u0443\u0442"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000008",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 8,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "artifact.created",
+    "payload": {
+      "artifactId": "44444444-4444-4444-8444-444444444444",
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "revision": 4,
+      "materialId": "demo-petg",
+      "printerId": "demo-fdm-01",
+      "simulated": true,
+      "layerHeightMm": 0.2,
+      "infillPercent": 30,
+      "nozzleTemperatureC": 240,
+      "bedTemperatureC": 80,
+      "explanation": "\u0423\u0447\u0435\u0431\u043D\u044B\u0439 \u043F\u0440\u043E\u0444\u0438\u043B\u044C",
+      "profileId": "demo-petg-fdm-01",
+      "profileSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000009",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 9,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "slice.created",
+    "payload": {
+      "artifact": {
+        "artifactId": "44444444-4444-4444-8444-444444444444",
+        "modelId": "22222222-2222-4222-8222-222222222222",
+        "runId": "11111111-1111-4111-8111-111111111111",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "byteLength": 1024,
+        "slicerVersion": "2.9.6",
+        "profileSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "purpose": "reference-only"
+      },
+      "revision": 4,
+      "printerId": "reference-fff",
+      "materialId": "reference-pla",
+      "profileId": "reference-fff",
+      "layerHeightMm": 0.2,
+      "infillPercent": 30,
+      "nozzleTemperatureC": 210,
+      "bedTemperatureC": 60,
+      "explanation": "\u0421\u0438\u043D\u0442\u0435\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 fixture \u043D\u0430\u0441\u0442\u043E\u044F\u0449\u0435\u0433\u043E \u0430\u0440\u0442\u0435\u0444\u0430\u043A\u0442\u0430; \u043D\u0435 \u0434\u043B\u044F \u043F\u0435\u0447\u0430\u0442\u0438.",
+      "elapsedMilliseconds": 3500
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000010",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 10,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "run.completed",
+    "payload": {},
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000011",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 11,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "run.failed",
+    "payload": {
+      "message": "\u041E\u0448\u0438\u0431\u043A\u0430"
+    },
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000012",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 12,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  },
+  {
+    "type": "run.cancelled",
+    "payload": {},
+    "schemaVersion": 1,
+    "eventId": "55555555-5555-4555-8555-000000000013",
+    "runId": "11111111-1111-4111-8111-111111111111",
+    "sequence": 13,
+    "timestamp": "2026-10-22T09:00:00+00:00",
+    "revision": 4
+  }
+]

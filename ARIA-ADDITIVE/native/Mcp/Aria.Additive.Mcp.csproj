@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Core/Aria.Additive.Core.csproj" />
+    <PackageReference Include="ModelContextProtocol.Core" Version="1.4.1" />
+  </ItemGroup>
+</Project>

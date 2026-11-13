@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "aria-additive-demo",
+  "version": "1.0.0",
+  "simulated": true,
+  "printers": [
+    {
+      "id": "demo-fdm-01",
+      "name": "Учебный FDM 01 · 220 × 220 × 250 мм",
+      "buildVolumeMm": [220, 220, 250],
+      "materialIds": ["demo-pla", "demo-petg"],
+      "simulated": true
+    },
+    {
+      "id": "demo-fdm-02",
+      "name": "Учебный FDM 02 · 120 × 120 × 120 мм",
+      "buildVolumeMm": [120, 120, 120],
+      "materialIds": ["demo-pla"],
+      "simulated": true
+    }
+  ],
+  "materials": [
+    {
+      "id": "demo-pla",
+      "name": "PLA · учебный",
+      "minimumNozzleTemperatureC": 190,
+      "maximumNozzleTemperatureC": 230,
+      "minimumBedTemperatureC": 40,
+      "maximumBedTemperatureC": 70,
+      "simulated": true
+    },
+    {
+      "id": "demo-petg",
+      "name": "PETG · учебный",
+      "minimumNozzleTemperatureC": 220,
+      "maximumNozzleTemperatureC": 260,
+      "minimumBedTemperatureC": 65,
+      "maximumBedTemperatureC": 90,
+      "simulated": true
+    }
+  ],
+  "profiles": [
+    {
+      "id": "demo-pla-fdm-01",
+      "version": "1.0.0",
+      "sha256": "247e922b8f3289c6f3276ed1954bcb5e654ba560ee5a10fa9dda796b62774f61",
+      "printerId": "demo-fdm-01",
+      "materialId": "demo-pla",
+      "simulated": true,
+      "source": "Учебный профиль ARIA Additive; не утверждён для реального оборудования",
+      "fileName": "profiles/demo-pla-fdm-01.ini"
+    },
+    {
+      "id": "demo-petg-fdm-01",
+      "version": "1.0.0",
+      "sha256": "4ed612ca9571a5f0801fbdab32d7eb03a08db1f0dd09cdc93bd28be7415f437f",
+      "printerId": "demo-fdm-01",
+      "materialId": "demo-petg",
+      "simulated": true,
+      "source": "Учебный профиль ARIA Additive; не утверждён для реального оборудования",
+      "fileName": "profiles/demo-petg-fdm-01.ini"
+    },
+    {
+      "id": "demo-pla-fdm-02",
+      "version": "1.0.0",
+      "sha256": "247e922b8f3289c6f3276ed1954bcb5e654ba560ee5a10fa9dda796b62774f61",
+      "printerId": "demo-fdm-02",
+      "materialId": "demo-pla",
+      "simulated": true,
+      "source": "Учебный профиль ARIA Additive; не утверждён для реального оборудования",
+      "fileName": "profiles/demo-pla-fdm-02.ini"
+    }
+  ]
+}

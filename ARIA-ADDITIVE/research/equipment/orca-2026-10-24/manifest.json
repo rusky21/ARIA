@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "repository": "OrcaSlicer/OrcaSlicer",
+  "commit": "a26501c0ed65b3a6546228ce5ab46cf962da00e9",
+  "license": "AGPL-3.0",
+  "files": [
+    {
+      "path": "Afinia.json",
+      "bytes": 4524,
+      "sha256": "87cfabb271237bf352022b8652ce886be3d17c81237639a559cecbaaa3433214"
+    },
+    {
+      "path": "Anker.json",
+      "bytes": 11076,
+      "sha256": "2fa16934fa471b50343bc9be926d24bd1b66ac81dad39263861837f906f9ca74"
+    },
+    {
+      "path": "Anycubic.json",
+      "bytes": 48366,
+      "sha256": "e859f8be76133017d73754c78e75a09264935a250c2f0ea7308132276be264dc"
+    },
+    {
+      "path": "Artillery.json",
+      "bytes": 20806,
+      "sha256": "608c3d9ddbfd1336cf36acd30163a41d1b13e31d19fb8573d1b05179467ac646"
+    },
+    {
+      "path": "BBL.json",
+      "bytes": 289094,
+      "sha256": "56539337bf38c682708d07a8c78540134bb2f7933ed071be3d4786d4bf1ceea4"
+    },
+    {
+      "path": "BIQU.json",
+      "bytes": 2820,
+      "sha256": "fe8b58aa39342b36c81775e737d9a144f9873e640832a569b3ab6f1567576d10"
+    },
+    {
+      "path": "Blocks.json",
+      "bytes": 12623,
+      "sha256": "885b9a41cdb55b02836db791d7c1f237d82880402185b239a047eab55da7cfcd"
+    },
+    {
+      "path": "CONSTRUCT3D.json",
+      "bytes": 2219,
+      "sha256": "d3dba5d5c4d7a6af1eedbfa7c6bbc843792ce812f86510ae0917998c992ae408"
+    },
+    {
+      "path": "Chuanying.json",
+      "bytes": 3966,
+      "sha256": "4fabc5446ddaab97fcec77550de5bf92bdba9e50ef5f5078404355352f8f114c"
+    },
+    {
+      "path": "Co Print.json",
+      "bytes": 2027,
+      "sha256": "2ffbe46b36211052990e64574dbbeb2a6750b4cfe3cd7a3ed8379efe7731c004"
+    },
+    {
+      "path": "CoLiDo.json",
+      "bytes": 6913,
+      "sha256": "df4c117f3db1cefd815a11c8f0787c8fc4ba1ac7e49276048d0a9d3d7c4a9f84"
+    },
+    {
+      "path": "Comgrow.json",
+      "bytes": 3826,
+      "sha256": "e765b2a1042b4e696125bf8e3136fadea7c7b1e0c87ce65f7a61eb105c87efab"
+    },
+    {
+      "path": "Creality.json",
+      "bytes": 158426,
+      "sha256": "f3292bdf23cdc985c4bc119ef86148428fdf59777b9d03c3f653f00967041be8"
+    },
+    {
+      "path": "Cubicon.json",
+      "bytes": 6961,
+      "sha256": "c9685d8c0c54dbd2ac05c54e1f4179aee1b5332a36c5fd48537654c439746f34"
+    },
+    {
+      "path": "Custom.json",
+      "bytes": 8243,
+      "sha256": "a90f0a87578a6360734b2226e79edf771910e877afc020458f772801ad1dc6f4"
+    },
+    {
+      "path": "DeltaMaker.json",
+      "bytes": 2236,
+      "sha256": "0bc472568b0d4536426fa9378a49ac7b66b839a0aea93fc90668bfb9d96973d5"
+    },
+    {
+      "path": "Dremel.json",
+      "bytes": 3144,
+      "sha256": "61461d42285f91b6121952784433ca6c2436daf32f63917a5b6c05c03bd5dbbd"
+    },
+    {
+      "path": "Elegoo.json",
+      "bytes": 77470,
+      "sha256": "48c4137907a013077c12aafc48a899a072dd5822cdce5aa4e294b044129a5476"
+    },
+    {
+      "path": "Eryone.json",
+      "bytes": 21235,
+      "sha256": "d4c71e3169596dfa9468b5046fac66d19fbf8e08cf37bca380df3d3fc2f3e07b"
+    },
+    {
+      "path": "FELIX Printers.json",
+      "bytes": 24545,
+      "sha256": "b7a92ff25470e6a5b9c4afeba3a56f3e07bfd987843c553a76254634b11cb66e"
+    },
+    {
+      "path": "FLSun.json",
+      "bytes": 7312,
+      "sha256": "b5b3e577674b1a69d770be4a5820eec6cf4c98c930726d7ccda249aa349b37bb"
+    },
+    {
+      "path": "Flashforge.json",
+      "bytes": 99615,
+      "sha256": "1119bb9f2a053e627a0bc8612532adae5b538f57d4b47008a9d8015d59400975"
+    },
+    {
+      "path": "FlyingBear.json",
+      "bytes": 10212,
+      "sha256": "b2d27e1ccf6f688f9f4c11a2c3b50415d171f7752bf5cc4d5515acd96f8736b2"
+    },
+    {
+      "path": "Folgertech.json",
+      "bytes": 2893,
+      "sha256": "17a96ac17fb1ff212cb1da2eb86afb4fbae0f314b0be50e53b77cc1e4edf4e40"
+    },
+    {
+      "path": "Geeetech.json",
+      "bytes": 17679,
+      "sha256": "c867a96c203761a10d8df7ffc0daef76f1e81f12c79f7eec7ed4aa216b5b4598"
+    },
+    {
+      "path": "Ginger Additive.json",
+      "bytes": 1646,
+      "sha256": "8b9426bb945845fcd4fc72ad13f7511051dd4f38fcbfa12ae3b1370c3e4de114"
+    },
+    {
+      "path": "Goofoo.json",
+      "bytes": 2073,
+      "sha256": "ef091ef4f30ec5609533a93f6c8e8a5a61bb0a0eec8b7845887918933c353aad"
+    },
+    {
+      "path": "IdeaFormer.json",
+      "bytes": 1588,
+      "sha256": "1ddc573a520954265a4299ca81d69365bb27d2618a14f1fb395bba0ddc767e54"
+    },
+    {
+      "path": "InfiMech.json",
+      "bytes": 12647,
+      "sha256": "a0cd7ec7e9b100dacc10eb6e510c0ce6442c9b2fad44349ef7b4ff92b3a1a8d9"
+    },
+    {
+      "path": "Kingroon.json",
+      "bytes": 2515,
+      "sha256": "5adf190da9bb064eac3c97304eea0bc615ff4a4b30d0c3420b81c364f860098c"
+    },
+    {
+      "path": "LH.json",
+      "bytes": 3541,
+      "sha256": "e2347fcc0b58d64788d60e2ee931b58779aab191b6a2c793d2e0c2f0f14315d3"
+    },
+    {
+      "path": "LICENSE.txt",
+      "bytes": 34520,
+      "sha256": "57c8ff33c9c0cfc3ef00e650a1cc910d7ee479a8bc509f6c9209a7c2a11399d6"
+    },
+    {
+      "path": "LONGER.json",
+      "bytes": 8895,
+      "sha256": "aa661f73895cfe5f6c401f2addc7ea9596d6bfcbbdb7ba7daffa2f0579edfb0d"
+    },
+    {
+      "path": "Lulzbot.json",
+      "bytes": 3397,
+      "sha256": "6e75dfc558d3282fc325306a61ca5e24704d28869ff44b92873686a0426c20a1"
+    },
+    {
+      "path": "M3D.json",
+      "bytes": 2187,
+      "sha256": "25ca8aa18d25646d55f012bc12ca4f9e13cdd5b5c1c00a7c04b80401149bf96f"
+    },
+    {
+      "path": "MagicMaker.json",
+      "bytes": 4191,
+      "sha256": "326c9dc64dfc25c8e5dd8002af59f8377a7ff1fca18cf26d7c9ef42d4d9560aa"
+    },
+    {
+      "path": "Mellow.json",
+      "bytes": 1791,
+      "sha256": "c5a4fb6627b319d2c78dd801ea04405fbcec716584e0b64faf00e6507c4d6cdb"
+    },
+    {
+      "path": "Meltingplot.json",
+      "bytes": 12620,
+      "sha256": "bcea996301ee30793051c70b2fe5d601681bfe62b206b00d1135abac917ef3cc"
+    },
+    {
+      "path": "OpenEYE.json",
+      "bytes": 6116,
+      "sha256": "f2d8cca1fe6d51b0f77d75bcf5003bab4d12c466d815490925527fcf97fdcdcc"
+    },
+    {
+      "path": "OrcaArena.json",
+      "bytes": 16756,
+      "sha256": "6e38932626c34f253093de4d5610e1a3db84645afa60884b482093bf62cb6733"
+    },
+    {
+      "path": "OrcaFilamentLibrary.json",
+      "bytes": 154949,
+      "sha256": "75822335ed8e42000694c0045f9491f6c027c8345523f039e52e5617ed5b9aff"
+    },
+    {
+      "path": "Peopoly.json",
+      "bytes": 3961,
+      "sha256": "fc8a53ba45eb39d777c49053f8ce1a2503406f59b36ecd195a3c3e5fcc2ca281"
+    },
+    {
+      "path": "Phrozen.json",
+      "bytes": 1628,
+      "sha256": "333ff5a37d8fa41f1ca4a101f5b2ee8d61b3ad63d2a1aa112a86c222524459ed"
+    },
+    {
+      "path": "Positron3D.json",
+      "bytes": 2120,
+      "sha256": "f640ed09ecf173d343f7aea3bd6b9eda875106442aa06442a0b09d468658dac6"
+    },
+    {
+      "path": "Pragostroj.json",
+      "bytes": 4898,
+      "sha256": "54cf3036e958b7aad73c49cdc5e22de93bc1ec5d1c1a6718f640ea8929c33a2d"
+    },
+    {
+      "path": "Printcepts.json",
+      "bytes": 1193,
+      "sha256": "937755f30d0464c96142fe1f91756f8e490a40c3713c4905e28ad908c11d651b"
+    },
+    {
+      "path": "Prusa.json",
+      "bytes": 91277,
+      "sha256": "18e462ef67333c389c52e21e650f362ba7ae70248bf2d9a80ed4edf7a5da327e"
+    },
+    {
+      "path": "Qidi.json",
+      "bytes": 225626,
+      "sha256": "5aba2f9cb25fa6da553a91720beeba0661e5cc9c3f962944c7bf3789e3cb262d"
+    },
+    {
+      "path": "RH3D.json",
+      "bytes": 6599,
+      "sha256": "e75a6f218d7f226687ce4d7e0dc968b4bc5d305813e4307912dcdfb8fd663ee5"
+    },
+    {
+      "path": "Raise3D.json",
+      "bytes": 1968,
+      "sha256": "0370a2cc3b8e87214a419a18e3f87e5a288d21c9f2f7764f2ae4d1378a39ae23"
+    },
+    {
+      "path": "Ratrig.json",
+      "bytes": 19181,
+      "sha256": "0ec810cf94b5a649e8675b50c9b580c66650a8de7206d48680271c1e1f430433"
+    },
+    {
+      "path": "RolohaunDesign.json",
+      "bytes": 3281,
+      "sha256": "090122884250cfeb7db0323f4176cb34ddfa773f40d5aa31dc56d1b1beadf9ef"
+    },
+    {
+      "path": "SecKit.json",
+      "bytes": 3380,
+      "sha256": "661e5ebda8ee26004ff13f1ab596b431b3a5313c95de95cb6ad7dd647a1d494a"
+    },
+    {
+      "path": "SeeMeCNC.json",
+      "bytes": 23540,
+      "sha256": "3e26133bd065b79931b13b14efc996e70280e6dd4ef5e607097a0067a2e2c220"
+    },
+    {
+      "path": "Snapmaker.json",
+      "bytes": 71751,
+      "sha256": "d6979c3d02e0e8d5c1c62ab4f9b2a0796b67a5a29418b3cb03c9506c7741415c"
+    },
+    {
+      "path": "Sovol.json",
+      "bytes": 14488,
+      "sha256": "4c81afd9755fc9619b79b4f607bd59a5147f413f6c22135e006243cb84e36e49"
+    },
+    {
+      "path": "Tiertime.json",
+      "bytes": 19618,
+      "sha256": "3dd3b1193c2a0e9775d22b1df83d368681ffb3935c3fe814c6ea03cb31d35830"
+    },
+    {
+      "path": "Tronxy.json",
+      "bytes": 1317,
+      "sha256": "fe288d1e637c39054b173ad3908e0a870aa07fc90f987a5ef0aa650357f82831"
+    },
+    {
+      "path": "TwoTrees.json",
+      "bytes": 2587,
+      "sha256": "256747aa176a9f2a84afbcbfba95f4d5649fe38dfa5b0d8b9633900f5ed46b5e"
+    },
+    {
+      "path": "UltiMaker.json",
+      "bytes": 7631,
+      "sha256": "0546b258640b2e2e28eb2d21cab4480e9342663cb0adc0baaeaa3d7e7d1bd129"
+    },
+    {
+      "path": "Vivedino.json",
+      "bytes": 5573,
+      "sha256": "22146c20c766874e69a2acd2a77ca376d749596f63ab078444c9bb241e732bed"
+    },
+    {
+      "path": "Volumic.json",
+      "bytes": 17640,
+      "sha256": "6adbe3aa17ef70db1c38d66d545e8924caa41d14831aaa1ad63ad911055e8e12"
+    },
+    {
+      "path": "Voron.json",
+      "bytes": 13676,
+      "sha256": "fdb25c9cd99f60770b7111df9843dbec8cab60e3f56a7c49b6f3cfb7aef85dee"
+    },
+    {
+      "path": "Voxelab.json",
+      "bytes": 842,
+      "sha256": "9af111f55f5956fde1c7c7628b0c55fa70a8e962e8f71c31d741c6dca9f85554"
+    },
+    {
+      "path": "Vzbot.json",
+      "bytes": 5575,
+      "sha256": "f03a2aeeb5b346984cfd8799c7434ac6769d0f4aa4c5a92ae2769f9b4e0aeadb"
+    },
+    {
+      "path": "WEMAKE3D.json",
+      "bytes": 7732,
+      "sha256": "7269547d1593c3a4aa1099743e4a33172762465dcfb1a1e5b91b26538ba27d49"
+    },
+    {
+      "path": "Wanhao France.json",
+      "bytes": 7826,
+      "sha256": "012afb5e3dcfe940810256010b36b7740659ec8436ac20fba98b8a46d83105fb"
+    },
+    {
+      "path": "Wanhao.json",
+      "bytes": 4832,
+      "sha256": "1a806dd71d155dead52b591eb50cbd11e924363dcc4e687ef28bd780b11a5c88"
+    },
+    {
+      "path": "WonderMaker.json",
+      "bytes": 13586,
+      "sha256": "794af6647dbc51a7feeff1265c6d9104e95572659d5b81555e5415cda39013f7"
+    },
+    {
+      "path": "Z-Bolt.json",
+      "bytes": 16976,
+      "sha256": "410b606ccd0896de50343f6cdec0a262399d838ee89e43aa46764767d927fab9"
+    },
+    {
+      "path": "blacklist.json",
+      "bytes": 61,
+      "sha256": "82393cd64521a8a45d0770f349756a0f5bec1ce291b6c0ec7b58878ca9b70871"
+    },
+    {
+      "path": "iQ.json",
+      "bytes": 3901,
+      "sha256": "c0ca74c2304ae92f306880add2a7eb9eab4e9fb24cfd46c6fb7815a35d0684e6"
+    },
+    {
+      "path": "re3D.json",
+      "bytes": 4655,
+      "sha256": "ec4277c91fc80de2c78ccc00a8350f3005c331c9b294dfbd103a725065b9d37f"
+    }
+  ]
+}

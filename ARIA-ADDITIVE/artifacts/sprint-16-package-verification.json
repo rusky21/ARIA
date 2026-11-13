@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "release": "release/ARIA-Additive-sprint-16",
+  "files": 1173,
+  "bytes": 268790698,
+  "allHashesVerified": true,
+  "verifiedAfterPackagedSmoke": true,
+  "unlistedFiles": [],
+  "manifestSha256": "1254c1d60df266d0a44abfbc8283ad1fe0141de676d7318341fb9a668f8c1404"
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-24",
+  "sprint": 9,
+  "typescript": 157,
+  "core": 137,
+  "mcp": 15,
+  "catalog": 10,
+  "failed": 0,
+  "packagedSmoke": "sprint-9-packaged-smoke.json",
+  "releaseFiles": 1173,
+  "releaseBytes": 268222421,
+  "registryConnected": false,
+  "physicalPrinting": false,
+  "productReadinessPercent": null
+}

@@ -1,0 +1,59 @@
+{
+  "request": {
+    "modelId": "22222222-2222-4222-8222-222222222222",
+    "revision": 4,
+    "printerId": "demo-fdm-01",
+    "unitsConfirmed": true,
+    "clearanceMm": 2
+  },
+  "analysis": {
+    "analysisId": "33333333-3333-4333-8333-333333333333",
+    "modelId": "22222222-2222-4222-8222-222222222222",
+    "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "revision": 4,
+    "printerId": "demo-fdm-01",
+    "catalogVersion": "1.0.0",
+    "simulated": true,
+    "scope": "educational-profile-bounds",
+    "buildVolumeMm": [
+      220,
+      220,
+      250
+    ],
+    "clearanceMm": 2,
+    "decision": "candidate-found",
+    "examinedOrientations": 24,
+    "candidates": [
+      {
+        "orientationId": "axis-01",
+        "rotationRowMajor": [
+          1,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "dimensionsMm": [
+          72,
+          72,
+          30
+        ],
+        "translationMm": [
+          74,
+          146,
+          32
+        ]
+      }
+    ],
+    "canStartPrint": false
+  },
+  "apply": {
+    "analysisId": "33333333-3333-4333-8333-333333333333",
+    "orientationId": "axis-01",
+    "revision": 4
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "source": "https://api.nuget.org/v3/index.json",
+  "packages": [
+    {
+      "id": "modelcontextprotocol.core",
+      "version": "1.4.1",
+      "sha512": "CvMhSjVRoieW9e06Lk3l/Mp6oRK5DRmcmpMx4V9f7ccDPoPGb5y2fIi8Zei5bh5vl54GfgH6X8F7XXu7S0PT7w=="
+    },
+    {
+      "id": "microsoft.extensions.ai.abstractions",
+      "version": "10.5.2",
+      "sha512": "o/SrmdCdkTQXE74zl1oTvMov9IRIxC04H/B3SoAN08+ipkzqpMjOTXCaDKEfyzQIUyzs7j6fzV5N//G1otN3zg=="
+    },
+    {
+      "id": "microsoft.extensions.logging.abstractions",
+      "version": "10.0.7",
+      "sha512": "Q/Bg0nT4qNXqSmTbdH7Ovoj2TRSCPE61RGBBPnETSJMCRdVJ9ObR1GlYUeGLoaLRXj2FQQ9h78pFS/xccRNDKQ=="
+    },
+    {
+      "id": "microsoft.extensions.dependencyinjection.abstractions",
+      "version": "10.0.7",
+      "sha512": "HtdxiP5fPpSxL8+QVoqr4z5XEXlWd0ZuKmMqdO0IJFvw0TWE6OjoPb03mpbPDuuKApMdoIeZPGCCsrUjb6agDA=="
+    }
+  ]
+}

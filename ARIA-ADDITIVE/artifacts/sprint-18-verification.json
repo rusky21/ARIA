@@ -1,0 +1,120 @@
+{
+  "sprint": 18,
+  "date": "2026-10-25",
+  "status": "accepted",
+  "readiness": {
+    "approximatePercent": 36,
+    "range": [
+      25,
+      40
+    ],
+    "deltaPercentagePoints": 0,
+    "weightedRubric": false
+  },
+  "tests": {
+    "typescript": 349,
+    "typescriptFiles": 18,
+    "core": 283,
+    "mcp": 15,
+    "total": 647,
+    "failed": 0,
+    "addedTypescript": 5,
+    "addedCore": 16
+  },
+  "typedContracts": "passed, unchanged v2 schema",
+  "build": {
+    "frontend": "passed",
+    "nativeRelease": "passed",
+    "warnings": 0,
+    "newDependencies": 0
+  },
+  "smoke": {
+    "report": "artifacts/sprint-18-accepted-smoke.json",
+    "ok": true,
+    "nativeRuns": 7,
+    "nativeCompletions": 5,
+    "inspection": {
+      "nativeConsentForms": 3,
+      "transportPolicyForms": 2,
+      "httpKeyFieldDisabled": true,
+      "httpsKeyFieldEnabled": true,
+      "declinedNoHttp": true,
+      "cancelRetry": true,
+      "httpRequests": 2,
+      "authenticatedRequests": 2,
+      "invalidKeyKeptDialogOpen": true,
+      "secretAbsentFromDom": true,
+      "activeExtruderSelected": true,
+      "primaryMcuOnly": true,
+      "configuredIsNotInstalled": true,
+      "rawConfigNotPublished": true
+    },
+    "operatorReview": {
+      "nativeForms": 5,
+      "acknowledgementRequired": true,
+      "cancelNoChange": true,
+      "selectedFieldsOnly": true,
+      "operatorProvenance": true,
+      "withdrawal": true,
+      "networkChangeDeniedCommit": true,
+      "httpRequests": 0,
+      "nozzleMismatchShown": true,
+      "noConfigurationAutofill": true,
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    "udpQueries": 1,
+    "httpRequests": 6,
+    "realLan": false,
+    "physicalPrinter": false,
+    "mcp": {
+      "sessions": 3,
+      "activeSessions": 0,
+      "initialized": 3,
+      "discoveries": 3,
+      "successfulTools": 8,
+      "progressNotifications": 13,
+      "cancellationNotifications": 2
+    },
+    "referenceArtifact": {
+      "artifactId": "75ed78ef-4b3c-4fac-a082-fda0a5401972",
+      "modelId": "2397041c-7855-4c7d-99cf-acd5a2bce737",
+      "runId": "6d5c383f-e8ce-45ce-826e-477dada70540",
+      "sha256": "7f466568734342c37d2840fdc918aa2c3145b7dc9ec0eaea7ca7628e84a79701",
+      "byteLength": 2629690,
+      "slicerVersion": "2.9.6",
+      "profileSha256": "df2702c8561cea10674b9a2894b285212c3202dbc0e22a9db4525a9c0bdc67b3",
+      "modelSha256": "1f51b10e42b397aa96eb77bb3ed5c99a92cc24df7dfd166d24b27b59df746c86",
+      "purpose": "reference-only"
+    },
+    "cliElapsedMilliseconds": 3835.2385,
+    "webView2": "155.0.4283.62"
+  },
+  "package": {
+    "sprint": 18,
+    "package": "C:\\Users\\fake_netrunner\\Desktop\\ARIA\\ARIA-ADDITIVE\\release\\ARIA-Additive-sprint-18-accepted",
+    "verifiedAfterPackagedSmoke": true,
+    "hashListedFiles": 1173,
+    "totalBytes": 268882789,
+    "manifestSha256": "761fe9eca8a2b49e53724aa6afd299aa9bf9243af6727288292a9afab291210c",
+    "mismatches": 0,
+    "unlistedFiles": []
+  },
+  "portfolio": {
+    "directory": "artifacts/portfolio-sprint-18-api-key",
+    "rawPngs": 6,
+    "visuallyReviewed": true
+  },
+  "notRun": [
+    "real printer/LAN/trusted HTTPS positive path",
+    "catalog suite",
+    "vulnerability audit",
+    "clean offline installation"
+  ],
+  "limits": [
+    "no physical identity or qualified real slicing route",
+    "no persistent credential vault/JWT/authenticated service scans",
+    "managed header copies, no total memory erasure guarantee",
+    "no physical print start, installer or local AI integration"
+  ]
+}

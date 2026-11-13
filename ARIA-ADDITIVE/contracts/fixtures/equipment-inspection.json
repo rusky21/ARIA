@@ -1,0 +1,684 @@
+{
+  "scope": {
+    "scopeId": "33333333-3333-4333-8333-333333333333",
+    "networkLabel": "Synthetic DTO fixture \u00B7 192.168.50.10/24",
+    "createdAt": "2026-10-22T09:00:00+00:00",
+    "expiresAt": "2026-10-22T09:05:00+00:00",
+    "fixture": false,
+    "targets": [
+      {
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "address": "192.168.50.20",
+        "port": 7125,
+        "useTls": false,
+        "protocol": "moonraker"
+      }
+    ]
+  },
+  "before": {
+    "schemaVersion": 2,
+    "targetId": "66666666-6666-4666-8666-000000000001",
+    "generation": 1,
+    "evaluatedAt": "2026-10-22T09:00:00+00:00",
+    "facts": [
+      {
+        "key": "model-key",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "technology",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "firmware-version",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "nozzle-diameter-mm",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "loaded-material-id",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "controller-software-version",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "configured-nozzle-diameter-mm",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      },
+      {
+        "key": "active-extruder",
+        "state": "unknown",
+        "value": null,
+        "evidence": []
+      }
+    ],
+    "physicalIdentityConfirmed": false,
+    "canStartPrint": false
+  },
+  "request": {
+    "scopeId": "33333333-3333-4333-8333-333333333333",
+    "targetId": "66666666-6666-4666-8666-000000000001",
+    "expectedGeneration": 1,
+    "inspectionId": "44444444-4444-4444-8444-444444444444"
+  },
+  "reports": [
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "completed",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 2,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "reported",
+            "value": {
+              "text": "v0.12.0-mcu-fixture",
+              "number": null
+            },
+            "evidence": [
+              {
+                "sourceId": "moonraker-status",
+                "kind": "device-report",
+                "value": {
+                  "text": "v0.12.0-mcu-fixture",
+                  "number": null
+                },
+                "observedAt": "2026-10-22T09:00:02+00:00",
+                "expiresAt": "2026-10-22T09:02:02+00:00",
+                "isCurrent": true
+              }
+            ]
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "reported",
+            "value": {
+              "text": null,
+              "number": 0.4
+            },
+            "evidence": [
+              {
+                "sourceId": "moonraker-status",
+                "kind": "device-report",
+                "value": {
+                  "text": null,
+                  "number": 0.4
+                },
+                "observedAt": "2026-10-22T09:00:02+00:00",
+                "expiresAt": "2026-10-22T09:02:02+00:00",
+                "isCurrent": true
+              }
+            ]
+          },
+          {
+            "key": "active-extruder",
+            "state": "reported",
+            "value": {
+              "text": "extruder1",
+              "number": null
+            },
+            "evidence": [
+              {
+                "sourceId": "moonraker-status",
+                "kind": "device-report",
+                "value": {
+                  "text": "extruder1",
+                  "number": null
+                },
+                "observedAt": "2026-10-22T09:00:02+00:00",
+                "expiresAt": "2026-10-22T09:02:02+00:00",
+                "isCurrent": true
+              }
+            ]
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "declined",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "cancelled",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "scope-changed",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": null,
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "authentication-required",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "not-recognized",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "response-rejected",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "unavailable",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    },
+    {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "targetId": "66666666-6666-4666-8666-000000000001",
+      "inspectionId": "44444444-4444-4444-8444-444444444444",
+      "status": "timed-out",
+      "startedAt": "2026-10-22T09:00:01+00:00",
+      "completedAt": "2026-10-22T09:00:03+00:00",
+      "passport": {
+        "schemaVersion": 2,
+        "targetId": "66666666-6666-4666-8666-000000000001",
+        "generation": 1,
+        "evaluatedAt": "2026-10-22T09:00:02+00:00",
+        "facts": [
+          {
+            "key": "model-key",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "technology",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "firmware-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "loaded-material-id",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "controller-software-version",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "configured-nozzle-diameter-mm",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          },
+          {
+            "key": "active-extruder",
+            "state": "unknown",
+            "value": null,
+            "evidence": []
+          }
+        ],
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      },
+      "physicalIdentityConfirmed": false,
+      "canStartPrint": false
+    }
+  ]
+}

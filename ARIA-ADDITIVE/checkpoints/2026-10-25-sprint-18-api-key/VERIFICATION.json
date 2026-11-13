@@ -1,0 +1,10 @@
+{
+  "sprint": 18,
+  "date": "2026-10-25",
+  "archive": "source-sprint-18-checkpoint.zip",
+  "sha256": "d2cabc3977accb9990ed8993a70136feffe0f0b3caabdca49885a2e0cec3eee3",
+  "bytes": 8990716,
+  "entries": 429,
+  "everyEntryMatchesCurrentSource": true,
+  "completeOfflineEnvironment": false
+}

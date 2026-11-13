@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../Core/Aria.Additive.Core.csproj" /></ItemGroup>
+  <ItemGroup><Compile Include="../TestSupport/MdnsWireFixture.cs" Link="MdnsWireFixture.cs" /></ItemGroup>
+</Project>

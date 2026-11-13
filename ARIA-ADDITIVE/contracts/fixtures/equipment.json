@@ -1,0 +1,146 @@
+{
+  "intent": {
+    "modelId": "22222222-2222-4222-8222-222222222222",
+    "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "unitsConfirmed": true,
+    "dimensionsMm": [
+      72,
+      72,
+      30
+    ],
+    "materialId": "pla",
+    "technology": "fff",
+    "requiredNozzleDiameterMm": 0.4
+  },
+  "observation": {
+    "instanceId": "11111111-1111-4111-8111-111111111111",
+    "configurationRevision": 3,
+    "modelKey": "fixture-model",
+    "technology": "fff",
+    "identityState": "confirmed",
+    "observedAt": "2026-10-22T09:00:00+00:00",
+    "firmwareVersion": "fixture-firmware",
+    "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "envelope": {
+      "shape": "rectangular",
+      "sizeMm": [
+        220,
+        220,
+        250
+      ],
+      "exclusionsChecked": true
+    },
+    "allowedMaterialIds": [
+      "pla",
+      "petg"
+    ],
+    "loadedMaterialId": "pla",
+    "nozzleDiameterMm": 0.4,
+    "ready": true
+  },
+  "route": {
+    "routeId": "fixture-route",
+    "printerModelKey": "fixture-model",
+    "technology": "fff",
+    "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "materialId": "pla",
+    "qualification": "bench-tested",
+    "profileSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "engineId": "fixture-engine",
+    "engineVersion": "1.0"
+  },
+  "reports": [
+    {
+      "schemaVersion": 1,
+      "scope": "preflight-current-orientation",
+      "decision": "compatible",
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "instanceId": "11111111-1111-4111-8111-111111111111",
+      "configurationRevision": 3,
+      "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "routeId": "fixture-route",
+      "profileSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "engineId": "fixture-engine",
+      "engineVersion": "1.0",
+      "evaluatedAt": "2026-10-22T09:00:00+00:00",
+      "canStartPrint": false,
+      "reasons": [
+        {
+          "code": "FIXTURE_REASON",
+          "classification": "information",
+          "message": "Synthetic DTO fixture; not a physical printer result."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "scope": "preflight-current-orientation",
+      "decision": "incompatible",
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "instanceId": "11111111-1111-4111-8111-111111111111",
+      "configurationRevision": 3,
+      "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "routeId": "fixture-route",
+      "profileSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "engineId": "fixture-engine",
+      "engineVersion": "1.0",
+      "evaluatedAt": "2026-10-22T09:00:00+00:00",
+      "canStartPrint": false,
+      "reasons": [
+        {
+          "code": "FIXTURE_REASON",
+          "classification": "incompatible",
+          "message": "Synthetic DTO fixture; not a physical printer result."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "scope": "preflight-current-orientation",
+      "decision": "insufficient-data",
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "instanceId": "11111111-1111-4111-8111-111111111111",
+      "configurationRevision": 3,
+      "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "routeId": "fixture-route",
+      "profileSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "engineId": "fixture-engine",
+      "engineVersion": "1.0",
+      "evaluatedAt": "2026-10-22T09:00:00+00:00",
+      "canStartPrint": false,
+      "reasons": [
+        {
+          "code": "FIXTURE_REASON",
+          "classification": "insufficient-data",
+          "message": "Synthetic DTO fixture; not a physical printer result."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "scope": "preflight-current-orientation",
+      "decision": "unsupported",
+      "modelId": "22222222-2222-4222-8222-222222222222",
+      "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "instanceId": "11111111-1111-4111-8111-111111111111",
+      "configurationRevision": 3,
+      "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "routeId": "fixture-route",
+      "profileSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "engineId": "fixture-engine",
+      "engineVersion": "1.0",
+      "evaluatedAt": "2026-10-22T09:00:00+00:00",
+      "canStartPrint": false,
+      "reasons": [
+        {
+          "code": "FIXTURE_REASON",
+          "classification": "unsupported",
+          "message": "Synthetic DTO fixture; not a physical printer result."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "repository": "OrcaSlicer/OrcaSlicer",
+  "commit": "a26501c0ed65b3a6546228ce5ab46cf962da00e9",
+  "license": "AGPL-3.0",
+  "manifestSha256": "21d2feb081bcfa09fcd1a2661b3f42b494bd79f2142a439d011163c83bae3fa1",
+  "catalogSha256": "277fe83d29e53a2855f238e6e834aaa8e1db1ca6f29f33b167d043aeba7d963c"
+}

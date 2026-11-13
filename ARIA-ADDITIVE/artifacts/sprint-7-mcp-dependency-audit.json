@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-10-23T02:27:39.455Z",
+  "method": "Official NuGet VulnerabilityInfo HTTPS JSON, native dotnet list blocked by Windows TLS credentials error; no TLS validation disabled.",
+  "packages": [
+    {
+      "id": "modelcontextprotocol.core",
+      "version": "1.4.1"
+    },
+    {
+      "id": "microsoft.extensions.ai.abstractions",
+      "version": "10.5.2"
+    },
+    {
+      "id": "microsoft.extensions.logging.abstractions",
+      "version": "10.0.7"
+    },
+    {
+      "id": "microsoft.extensions.dependencyinjection.abstractions",
+      "version": "10.0.7"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://api.nuget.org/v3-vulnerabilities/2026.10.19.23.33.13/vulnerability.base.json",
+      "updated": "2026-10-19T23:33:13.4608684Z"
+    },
+    {
+      "url": "https://api.nuget.org/v3-vulnerabilities/2026.10.19.23.33.13/2026.10.22.17.33.31/vulnerability.update.json",
+      "updated": "2026-10-22T17:33:32.4474055Z"
+    }
+  ],
+  "matchingAdvisoryRecords": []
+}

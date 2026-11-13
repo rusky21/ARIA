@@ -1,0 +1,43 @@
+{
+  "name": "aria-additive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5174 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "generate:demo": "node scripts/generate-demo.mjs",
+    "verify:contracts": "node scripts/verify-contracts.mjs",
+    "desktop:build": "npm run build && node scripts/desktop.mjs build",
+    "desktop:test": "node scripts/desktop.mjs test",
+    "desktop:smoke": "node scripts/desktop.mjs smoke",
+    "desktop:package": "node scripts/package-desktop.mjs",
+    "slicer:prepare": "node scripts/prepare-slicer.mjs",
+    "mcp:prepare": "node scripts/prepare-mcp.mjs",
+    "equipment:verify": "node scripts/equipment-catalog.mjs --verify",
+    "equipment:test": "node --test scripts/equipment-catalog.test.mjs",
+    "slicer:benchmark": "node scripts/slicer-benchmark.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "0.170.0",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "20.17.6",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.170.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "postcss": "8.5.31",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.6.3",
+    "vite": "6.4.5",
+    "vitest": "4.1.12"
+  }
+}

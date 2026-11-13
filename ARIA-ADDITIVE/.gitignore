@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.npm-cache/
+*.local
+.dotnet-home/
+audit.tmp.json
+.nuget-feed/
+.nuget-packages/
+.desktop-runtime/
+release/
+.vendor-cache/
+vendor/
+.slicer-jobs/
+artifacts/*.gcode

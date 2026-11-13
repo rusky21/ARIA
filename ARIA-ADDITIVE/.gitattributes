@@ -1,0 +1,7 @@
+catalog/catalog.json text eol=lf
+catalog/profiles/*.ini text eol=lf
+reference/*.ini text eol=lf
+reference/*.json text eol=lf
+research/equipment/**/raw/** -text
+research/equipment/**/catalog.json text eol=lf
+research/equipment/**/manifest.json text eol=lf

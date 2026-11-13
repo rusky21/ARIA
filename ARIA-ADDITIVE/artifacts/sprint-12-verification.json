@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-24",
+  "typescript": {
+    "passed": 196,
+    "files": 11,
+    "failed": 0
+  },
+  "core": {
+    "passed": 170,
+    "failed": 0
+  },
+  "mcp": {
+    "passed": 15,
+    "failed": 0
+  },
+  "contracts": "C# emitted events, equipment, placement and model-placement fixtures; Zod accepted",
+  "builds": {
+    "typecheck": true,
+    "vite": true,
+    "dotnetRelease": true,
+    "dotnetWarnings": 0
+  },
+  "package": {
+    "release": "release/ARIA-Additive-sprint-12-accepted",
+    "files": 1173,
+    "bytes": 268379777,
+    "allHashesVerified": true
+  },
+  "packagedSmoke": "sprint-12-accepted-smoke.json",
+  "smokeOk": true,
+  "gcodeBytes": 2629690,
+  "gcodeSha256": "4ba69c936bd948eee89b33d53ce9e16cd94c244dc50f8b5f3ccbfe64591ca0d2",
+  "readiness": {
+    "approximatePercent": 31,
+    "previousApproximatePercent": 30,
+    "range": [
+      25,
+      35
+    ],
+    "formalWeightedRubric": false
+  },
+  "hardwareTests": false,
+  "cleanOfflineInstallationTest": false,
+  "newDependencies": false,
+  "catalogSuiteRerun": false
+}

@@ -1,0 +1,8 @@
+{
+  "01-native-https.png": "fffb30db96e51d008ce40445116263d8623e945a6c71bb0948d0fcd08ee22bce",
+  "02-native-http-blocked.png": "109b57e032a028d47ec14e1a2c8d5a10c288fdc6fe887bd85a51709edfc9cd45",
+  "03-native-masked-key.png": "4234f5306a5a91e5c92ca30c11c5f1825aa3dc8346189679081440a5eb63ef29",
+  "04-klipper-passport.png": "646d7e81f65bd1232f3893426ebc4dacd27840e7c4abda28b16055f62d3280a5",
+  "05-nozzle-difference.png": "d9cabd59e15c3d70a7bdead25f74dfbce4964d1450bd9672d0648fca2ed49c9d",
+  "06-reference-result.png": "b01bdd6ae4abefdd76164d1878c0cc42f51bf48a328d8f9f21c2db85e4867d18"
+}

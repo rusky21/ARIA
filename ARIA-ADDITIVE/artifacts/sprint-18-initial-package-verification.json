@@ -1,0 +1,10 @@
+{
+  "sprint": 18,
+  "package": "C:\\Users\\fake_netrunner\\Desktop\\ARIA\\ARIA-ADDITIVE\\release\\ARIA-Additive-sprint-18",
+  "verifiedAfterPackagedSmoke": true,
+  "hashListedFiles": 1173,
+  "totalBytes": 268882797,
+  "manifestSha256": "4624452d9f25ab07d42c55234221c9c52a9b9dc27fda220d89d765105007516b",
+  "mismatches": 0,
+  "unlistedFiles": []
+}

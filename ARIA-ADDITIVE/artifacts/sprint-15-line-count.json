@@ -1,0 +1,24 @@
+{
+  "scope": "ARIA-ADDITIVE only",
+  "definition": "Physical lines, including comments and blanks; excludes dependencies, generated builds, binary fixtures, evidence artifacts and checkpoints.",
+  "code": {
+    "files": 123,
+    "lines": 12957,
+    "nonempty": 12433
+  },
+  "tests": {
+    "files": 33,
+    "lines": 4578,
+    "nonempty": 4478
+  },
+  "applicationAndTools": {
+    "files": 90,
+    "lines": 8379,
+    "nonempty": 7955
+  },
+  "markdown": {
+    "files": 39,
+    "lines": 3011,
+    "nonempty": 1907
+  }
+}

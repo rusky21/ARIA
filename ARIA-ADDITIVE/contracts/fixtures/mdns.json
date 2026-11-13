@@ -1,0 +1,50 @@
+{
+  "state": {
+    "scope": {
+      "scopeId": "33333333-3333-4333-8333-333333333333",
+      "networkLabel": "Synthetic mDNS DTO \u00B7 192.168.50.10/24",
+      "createdAt": "2026-10-22T09:00:00+00:00",
+      "expiresAt": "2026-10-22T09:05:00+00:00",
+      "fixture": false
+    },
+    "activeBrowseId": null
+  },
+  "request": {
+    "scopeId": "33333333-3333-4333-8333-333333333333",
+    "browseId": "11111111-1111-4111-8111-111111111111"
+  },
+  "adopt": {
+    "scopeId": "33333333-3333-4333-8333-333333333333",
+    "browseId": "11111111-1111-4111-8111-111111111111",
+    "candidateId": "22222222-2222-4222-8222-222222222222"
+  },
+  "report": {
+    "scopeId": "33333333-3333-4333-8333-333333333333",
+    "browseId": "11111111-1111-4111-8111-111111111111",
+    "status": "completed",
+    "startedAt": "2026-10-22T09:00:01+00:00",
+    "completedAt": "2026-10-22T09:00:02+00:00",
+    "fixture": false,
+    "candidates": [
+      {
+        "candidateId": "22222222-2222-4222-8222-222222222222",
+        "address": "192.168.50.20",
+        "port": 5000,
+        "protocol": "octoprint",
+        "expiresAt": "2026-10-22T09:00:10+00:00"
+      },
+      {
+        "candidateId": "44444444-4444-4444-8444-444444444444",
+        "address": "192.168.50.21",
+        "port": 7125,
+        "protocol": "moonraker",
+        "expiresAt": "2026-10-22T09:00:10+00:00"
+      }
+    ],
+    "receivedDatagrams": 4,
+    "rejectedDatagrams": 1,
+    "sentQueries": 3,
+    "physicalIdentityConfirmed": false,
+    "canStartPrint": false
+  }
+}

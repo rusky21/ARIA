@@ -1,0 +1,354 @@
+{
+  "sprint": 17,
+  "acceptedOn": "2026-10-25",
+  "ok": true,
+  "readiness": {
+    "estimatePercent": 36,
+    "range": [
+      25,
+      40
+    ],
+    "approximateDeltaPoints": 1,
+    "formalWeightedRubric": false
+  },
+  "checks": {
+    "typescript": {
+      "files": 18,
+      "passed": 344,
+      "failed": 0
+    },
+    "core": {
+      "passed": 267,
+      "failed": 0
+    },
+    "mcp": {
+      "passed": 15,
+      "failed": 0
+    },
+    "typedFixtures": true,
+    "typecheck": true,
+    "viteBuild": true,
+    "nativeReleaseBuild": true,
+    "nativeWarnings": 0,
+    "nativeLogSha256": "e1145058c8f72beecb048fe415c98d2eb45274238885156a5e89fe22d95ae2d0",
+    "catalogSuiteRerun": false,
+    "vulnerabilityAuditRerun": false
+  },
+  "package": {
+    "ok": true,
+    "release": "release/ARIA-Additive-sprint-17",
+    "files": 1173,
+    "bytes": 268867375,
+    "allHashesVerified": true,
+    "verifiedAfterPackagedSmoke": true,
+    "unlistedFiles": [],
+    "manifestSha256": "a6d76ee5c497d61ca547d8c9cfc4715950a65d3c1f007afc4334c8c39b23871f"
+  },
+  "smoke": {
+    "report": "artifacts/sprint-17-packaged-smoke.json",
+    "nativeWindow": true,
+    "webgl": true,
+    "bridge": true,
+    "serverGeometry": true,
+    "verifiedCatalog": true,
+    "unitsConfirmation": true,
+    "compatibilityGuard": true,
+    "nativeRuns": 7,
+    "nativeCompletions": 5,
+    "staleGuard": true,
+    "cancellation": true,
+    "queue": true,
+    "realReferenceSlicing": true,
+    "hostExport": true,
+    "referenceQueueDenied": true,
+    "staleExportDenied": true,
+    "observedSlicerPid": 3840,
+    "layout": "neutral-workbench",
+    "layoutChecks": [
+      {
+        "width": 1466,
+        "height": 923,
+        "devicePixelRatio": 1.25,
+        "scrollWidth": 1451,
+        "canvasWidth": 992,
+        "canvasHeight": 399,
+        "clipped": []
+      },
+      {
+        "width": 1266,
+        "height": 763,
+        "devicePixelRatio": 1.25,
+        "scrollWidth": 1251,
+        "canvasWidth": 792,
+        "canvasHeight": 301,
+        "clipped": []
+      },
+      {
+        "width": 886,
+        "height": 614,
+        "devicePixelRatio": 1.25,
+        "scrollWidth": 871,
+        "canvasWidth": 776,
+        "canvasHeight": 421,
+        "clipped": []
+      },
+      {
+        "width": 1173,
+        "height": 738,
+        "devicePixelRatio": 1.5625,
+        "scrollWidth": 1161,
+        "canvasWidth": 742,
+        "canvasHeight": 301,
+        "clipped": []
+      },
+      {
+        "width": 977,
+        "height": 615,
+        "devicePixelRatio": 1.875,
+        "scrollWidth": 967,
+        "canvasWidth": 872.0000610351562,
+        "canvasHeight": 421.0000305175781,
+        "clipped": []
+      }
+    ],
+    "dockTabs": true,
+    "keyboardTabs": true,
+    "viewerModes": true,
+    "sectionWorker": true,
+    "sectionClosedAndCoplanar": true,
+    "sectionLatestHeight": true,
+    "discovery": {
+      "fixture": true,
+      "lanScanned": false,
+      "sourceBound": true,
+      "serviceOnly": true,
+      "physicalIdentityConfirmed": false,
+      "requestCount": 3,
+      "nativePickerRendered": true,
+      "networkChangeRevoked": true,
+      "cancellation": true,
+      "retry": true,
+      "focusTrap": true,
+      "layoutChecks": [
+        {
+          "width": 1466,
+          "height": 923,
+          "devicePixelRatio": 1.25,
+          "scrollWidth": 1451,
+          "canvasWidth": 992,
+          "canvasHeight": 399,
+          "clipped": []
+        },
+        {
+          "width": 1266,
+          "height": 763,
+          "devicePixelRatio": 1.25,
+          "scrollWidth": 1251,
+          "canvasWidth": 792,
+          "canvasHeight": 301,
+          "clipped": []
+        },
+        {
+          "width": 886,
+          "height": 614,
+          "devicePixelRatio": 1.25,
+          "scrollWidth": 871,
+          "canvasWidth": 776,
+          "canvasHeight": 421,
+          "clipped": []
+        },
+        {
+          "width": 1173,
+          "height": 738,
+          "devicePixelRatio": 1.5625,
+          "scrollWidth": 1161,
+          "canvasWidth": 742,
+          "canvasHeight": 301,
+          "clipped": []
+        },
+        {
+          "width": 977,
+          "height": 615,
+          "devicePixelRatio": 1.875,
+          "scrollWidth": 967,
+          "canvasWidth": 872.0000610351562,
+          "canvasHeight": 421.0000305175781,
+          "clipped": []
+        }
+      ]
+    },
+    "mdns": {
+      "fixture": true,
+      "lanScanned": false,
+      "udpQueries": 1,
+      "httpRequests": 1,
+      "duplicateAdvertisementsMerged": true,
+      "txtIgnored": true,
+      "nativeCandidateAdoption": true,
+      "networkChangeRevoked": true,
+      "physicalIdentityConfirmed": false,
+      "passport": {
+        "reportedKlipperVersion": true,
+        "unknownFieldsBeforeInspection": 7,
+        "hostnameNotModel": true,
+        "sourceVisible": true,
+        "layoutChecks": [
+          {
+            "width": 1466,
+            "height": 923,
+            "devicePixelRatio": 1.25,
+            "scrollWidth": 1451,
+            "canvasWidth": 992,
+            "canvasHeight": 399,
+            "clipped": []
+          },
+          {
+            "width": 1266,
+            "height": 763,
+            "devicePixelRatio": 1.25,
+            "scrollWidth": 1251,
+            "canvasWidth": 792,
+            "canvasHeight": 301,
+            "clipped": []
+          },
+          {
+            "width": 886,
+            "height": 614,
+            "devicePixelRatio": 1.25,
+            "scrollWidth": 871,
+            "canvasWidth": 776,
+            "canvasHeight": 421,
+            "clipped": []
+          },
+          {
+            "width": 1173,
+            "height": 738,
+            "devicePixelRatio": 1.5625,
+            "scrollWidth": 1161,
+            "canvasWidth": 742,
+            "canvasHeight": 301,
+            "clipped": []
+          },
+          {
+            "width": 977,
+            "height": 615,
+            "devicePixelRatio": 1.875,
+            "scrollWidth": 967,
+            "canvasWidth": 872.0000610351562,
+            "canvasHeight": 421.0000305175781,
+            "clipped": []
+          }
+        ]
+      },
+      "inspection": {
+        "nativeConsentForms": 3,
+        "declinedNoHttp": true,
+        "cancelRetry": true,
+        "httpRequests": 2,
+        "activeExtruderSelected": true,
+        "primaryMcuOnly": true,
+        "configuredIsNotInstalled": true,
+        "rawConfigNotPublished": true
+      },
+      "review": {
+        "nativeForms": 5,
+        "acknowledgementRequired": true,
+        "cancelNoChange": true,
+        "selectedFieldsOnly": true,
+        "operatorProvenance": true,
+        "withdrawal": true,
+        "networkChangeDeniedCommit": true,
+        "httpRequests": 0,
+        "nozzleMismatchShown": true,
+        "noConfigurationAutofill": true,
+        "physicalIdentityConfirmed": false,
+        "canStartPrint": false
+      }
+    },
+    "orientation": {
+      "candidateCount": 24,
+      "previewOnly": true,
+      "sourceModelId": "90c66580-7d41-4e40-bc00-c8440b2b9577",
+      "sourceModelHash": "1f51b10e42b397aa96eb77bb3ed5c99a92cc24df7dfd166d24b27b59df746c86",
+      "rotatedModelId": "9eccf846-5ca1-401a-a355-ce914cf458c1",
+      "rotatedModelHash": "4c4f5c42f47fce66fb1b3c5ed3078d42e775afb529106e7455d8d25fc0c19b49",
+      "dimensionsMm": [
+        72,
+        30.000000000000004,
+        72
+      ],
+      "originalPreserved": true,
+      "staleResultRevoked": true,
+      "newSection": true,
+      "rotatedDemo": true,
+      "rotatedReferenceDenied": true
+    },
+    "mcp": {
+      "sessions": 3,
+      "activeSessions": 0,
+      "initialized": 3,
+      "discoveries": 3,
+      "successfulTools": 8,
+      "progressNotifications": 13,
+      "cancellationNotifications": 2
+    },
+    "mcpProtocolVersion": "2025-11-25",
+    "realCliCancellation": true,
+    "referenceRetry": true,
+    "artifact": {
+      "artifactId": "7acac2b4-0d7b-4a3b-9b42-e0c88fb470d4",
+      "modelId": "90c66580-7d41-4e40-bc00-c8440b2b9577",
+      "runId": "2f79fc51-3d56-4663-ba28-0a435fd8a1d4",
+      "sha256": "aaa5beedf4f2f5d17aec6bab7dc546807c85fa88295f39f7897fb5c5c095e065",
+      "byteLength": 2629690,
+      "slicerVersion": "2.9.6",
+      "profileSha256": "df2702c8561cea10674b9a2894b285212c3202dbc0e22a9db4525a9c0bdc67b3",
+      "modelSha256": "1f51b10e42b397aa96eb77bb3ed5c99a92cc24df7dfd166d24b27b59df746c86",
+      "purpose": "reference-only"
+    },
+    "elapsedMilliseconds": 3682.8178,
+    "runtime": "155.0.4283.62"
+  },
+  "gallery": {
+    "directory": "artifacts/portfolio-sprint-17-klipper",
+    "files": {
+      "01-native-read-consent.png": "e56d11f55a32dc2001f604f797e0976419f60202fcd400001c30545f39e44932",
+      "02-klipper-parameters.png": "c4aa7537a5534325a4a3f8e99476a20d7449989427b8c25417f783d71bc28664",
+      "03-nozzle-difference.png": "6299e71661db1bbf1b5559410587bfd1b2ff309bbf2060b2dc42fa35940b9bc3",
+      "04-native-operator-review.png": "f1780a77eb24d988b2934472b622dd9debdc6a93398729bbcc70b0d0895b6c63",
+      "05-after-withdrawal.png": "e7a69d9de87a91acc0cf857808863d8c565358034c4c6ce20a4c6715fa25688e",
+      "06-compact-comparison.png": "690bb2c9e442eaded410df2bbfa224d465bb79a178d42d566242b821fe37ff8c"
+    }
+  },
+  "lineCount": {
+    "scope": "ARIA-ADDITIVE only",
+    "definition": "Physical lines including comments/blanks, excludes donor/dependencies/builds/artifact captures/checkpoints.",
+    "code": {
+      "files": 134,
+      "lines": 13919,
+      "nonempty": 13373
+    },
+    "tests": {
+      "files": 37,
+      "lines": 4996,
+      "nonempty": 4893
+    },
+    "applicationAndTools": {
+      "files": 97,
+      "lines": 8923,
+      "nonempty": 8480
+    },
+    "markdown": {
+      "files": 45,
+      "lines": 3231,
+      "nonempty": 2027
+    }
+  },
+  "limits": [
+    "Synthetic loopback only, no real LAN/printer qualification",
+    "Primary mcu only; configured nozzle does not prove installed nozzle",
+    "No model/physical identity/catalog mapping or qualified route",
+    "No credentials/USB/local AI/production queue/installer",
+    "Disk-backed WebView2/CLI, not complete OS sandbox/RAM-only/KII claim"
+  ]
+}

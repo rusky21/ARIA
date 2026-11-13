@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "scope": "axis-aligned-24-normalized-bounds",
+  "modelId": "22222222-2222-4222-8222-222222222222",
+  "modelSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "instanceId": "11111111-1111-4111-8111-111111111111",
+  "configurationRevision": 3,
+  "observationGeneration": 7,
+  "configurationFingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "evaluatedAt": "2026-10-22T09:00:00+00:00",
+  "clearanceMm": 2,
+  "decision": "candidate-found",
+  "reasons": [
+    "AXIS_ALIGNED_CANDIDATE_FOUND",
+    "PROCESS_AND_COLLISIONS_NOT_QUALIFIED"
+  ],
+  "examinedOrientations": 24,
+  "candidates": [
+    {
+      "orientationId": "axis-00",
+      "rotationRowMajor": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensionsMm": [
+        72,
+        72,
+        30
+      ],
+      "translationMm": [
+        74,
+        74,
+        2
+      ]
+    }
+  ],
+  "canStartPrint": false
+}
