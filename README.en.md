@@ -1,6 +1,6 @@
 # ARIA
 
-[Русский](README.md) · **English** · [MIT](LICENSE)
+[Русский](README.md) · **English** · [Contributing](CONTRIBUTING.en.md) · [Releases](https://github.com/rusky21/ARIA/releases) · [MIT](LICENSE)
 
 **ARIA** brings together two independent applications. **AI Supporter** lets you monitor a local network and manage devices through a web dashboard, chat, or voice commands. **ARIA Additive** lets you inspect a 3D model, check its geometry, and try a 3D printing workflow. Both applications have Russian-language interfaces.
 
